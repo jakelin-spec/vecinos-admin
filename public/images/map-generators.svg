@@ -1,0 +1,17 @@
+<svg width="469" height="256" viewBox="0 0 469 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="469" height="256" rx="14" fill="#1A1640"/>
+  <!-- Terrain shapes -->
+  <path d="M0 180 Q80 140 160 170 Q240 200 320 160 Q400 120 469 150 V256 H0 Z" fill="#1E3A1E" opacity="0.4"/>
+  <path d="M0 200 Q120 170 200 190 Q300 220 400 185 Q440 175 469 180 V256 H0 Z" fill="#2A4A2A" opacity="0.3"/>
+  <!-- Solar panels -->
+  <rect x="100" y="120" width="60" height="30" rx="2" fill="#4A4570" opacity="0.5" transform="rotate(-10 100 120)"/>
+  <rect x="180" y="100" width="60" height="30" rx="2" fill="#4A4570" opacity="0.5" transform="rotate(-10 180 100)"/>
+  <rect x="260" y="110" width="60" height="30" rx="2" fill="#4A4570" opacity="0.5" transform="rotate(-10 260 110)"/>
+  <!-- Grid lines -->
+  <line x1="0" y1="64" x2="469" y2="64" stroke="#7B61FF" stroke-width="0.5" opacity="0.15"/>
+  <line x1="0" y1="128" x2="469" y2="128" stroke="#7B61FF" stroke-width="0.5" opacity="0.15"/>
+  <line x1="0" y1="192" x2="469" y2="192" stroke="#7B61FF" stroke-width="0.5" opacity="0.15"/>
+  <line x1="117" y1="0" x2="117" y2="256" stroke="#7B61FF" stroke-width="0.5" opacity="0.15"/>
+  <line x1="234" y1="0" x2="234" y2="256" stroke="#7B61FF" stroke-width="0.5" opacity="0.15"/>
+  <line x1="351" y1="0" x2="351" y2="256" stroke="#7B61FF" stroke-width="0.5" opacity="0.15"/>
+</svg>
